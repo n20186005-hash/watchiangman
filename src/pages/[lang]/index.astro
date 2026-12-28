@@ -38,16 +38,7 @@ const { lang, messages } = await getI18n(Astro.url);
     <Ecosystem messages={messages} />
     <Legends messages={messages} />
     <History messages={messages} />
-    <!-- Server island: rendered in the Cloudflare Worker on request, never shipped as JS -->
-    <Weather lang={lang} server:defer>
-      <div slot="fallback" class="py-20 bg-teakDeep text-ivory">
-        <div class="max-w-7xl mx-auto px-5 animate-pulse">
-          <div class="h-4 w-28 rounded bg-ivory/15"></div>
-          <div class="mt-3 h-10 w-72 rounded bg-ivory/10"></div>
-          <div class="mt-4 h-4 w-96 rounded bg-ivory/10"></div>
-        </div>
-      </div>
-    </Weather>
+    <Weather lang={lang} messages={messages} />
     <Seasons messages={messages} />
     <Guide messages={messages} />
     <Etiquette lang={lang} messages={messages} />

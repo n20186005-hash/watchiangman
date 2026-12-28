@@ -45,3 +45,11 @@ export const getI18n = async (url: URL) => {
   const t = (key: string) => lookup(messages as unknown as Record<string, unknown>, key);
   return { lang, t, messages };
 };
+
+export function forecastUrls(lang: Lang) {
+  const base = lang === 'th' ? 'https://www.tmd.go.th' : 'https://www.tmd.go.th/en';
+  return {
+    local: `${base}/weather/province/chiang-mai`,
+    regional: `${base}/weather/region/northern`,
+  };
+}

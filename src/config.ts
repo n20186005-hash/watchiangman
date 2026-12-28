@@ -14,7 +14,6 @@ export interface SiteConfig {
   galleryPrefix: string;
   sameAs: string[];
   sources: { name: string; url: string }[];
-  openMeteo: { latitude: number; longitude: number; timezone: string };
 }
 
 export const siteConfig: SiteConfig = {
@@ -45,7 +44,6 @@ export const siteConfig: SiteConfig = {
     { name: 'Tourism Authority of Thailand', url: 'https://www.tourismthailand.org/' },
     { name: 'Google Maps — Wat Chiang Man', url: 'https://maps.app.goo.gl/DdaTVFZ9VYRFPztZ7' },
   ],
-  openMeteo: { latitude: 18.7938, longitude: 98.9867, timezone: 'Asia/Bangkok' },
 };
 
 /**

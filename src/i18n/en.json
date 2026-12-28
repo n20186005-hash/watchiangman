@@ -43,7 +43,13 @@
   },
   "weather": {
     "label": "Plan your visit",
-    "heading": "Weather in Chiang Mai right now",
+    "heading": "Chiang Mai weather",
+    "officialProvider": "Thai Meteorological Department",
+    "officialLocal": "Check the Chiang Mai forecast",
+    "officialRegional": "Check the Northern Thailand forecast",
+    "localDetail": "Current conditions, the seven-day forecast and local sunset time are available on the official Chiang Mai weather page.",
+    "regionalDetail": "Check the regional outlook if you plan to travel beyond Chiang Mai.",
+    "plannerDetail": "Check cloud cover and local sunset time before planning photos.",
     "intro": "The old city sits in a tropical savanna belt: hot days, a clear rainy season, and a hazy spell in late winter. Check today's conditions before you set out on foot.",
     "nowLabel": "Current conditions",
     "feelsLike": "Feels like",
@@ -658,7 +664,7 @@
     "reviewNote": "Reviews · last checked October 2026 — synced from Google Maps user reviews; copyright belongs to the original authors and Google Maps. Reviews are shown on this page only and are not included in our structured data.",
     "reviewLinkLabel": "See all reviews on Google Maps",
     "weatherTitle": "Weather & climate data",
-    "weatherText": "Live conditions and the 7-day forecast are produced for the temple's coordinates by the Open-Meteo forecast service; seasonal normals use the WMO 1991–2020 reference period for the Chiang Mai station. Figures are travel guidance, not an official warning service — follow local advisories in severe weather.",
+    "weatherText": "The official Chiang Mai forecast is provided by the Thai Meteorological Department; seasonal normals use the WMO 1991–2020 reference period for the Chiang Mai station. Figures are travel guidance, not an official warning service — follow local advisories in severe weather.",
     "govTitle": "Official tourism portal",
     "govText": "For official updates and regional tourism information, visit the Thailand / Chiang Mai Official Tourism Portal.",
     "govLinkLabel": "Official Tourism Portal",
@@ -757,7 +763,7 @@
       "updated": "Last updated: 2026",
       "sections": [
         { "h": "Use of this site", "p": "This is an independent guide provided for general information. Verify details such as opening hours before you travel." },
-        { "h": "No affiliation", "p": "We are not affiliated with Wat Chiang Man or any referenced service." },
+        { "h": "No affiliation", "p": "We are not affiliated with Wat Chiang Man. We may earn a commission through clearly marked affiliate links." },
         { "h": "Liability", "p": "Use the information at your own risk; we are not liable for any loss arising from its use." }
       ]
     },

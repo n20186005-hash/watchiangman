@@ -6,8 +6,7 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   site: 'https://www.watchiangman.com',
   // Cloudflare Workers (Workers + Assets, directory mode)
-  // Static pages are prerendered; the weather block is a server island (server:defer)
-  // rendered on demand inside the Worker.
+  // Static pages, including the official forecast links, are prerendered.
   adapter: cloudflare({
     platformProxy: { enabled: true },
   }),
